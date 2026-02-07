@@ -1,0 +1,2 @@
+# TalentAi
+PROJECT ON GENERATIVE AI
